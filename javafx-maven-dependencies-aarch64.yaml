@@ -1,5 +1,10 @@
 - type: file
   dest: .m2/repository/org/openjfx/javafx-base/14
+  url: https://repo.maven.apache.org/maven2/org/openjfx/javafx-base/14/javafx-base-14.jar
+  sha256: f413a1dae1f46939493cde6b55fc6adf8ee6c978b86e42437bf685d0e6e1312f
+  only-arches: [aarch64]
+- type: file
+  dest: .m2/repository/org/openjfx/javafx-base/14
   url: https://repo.maven.apache.org/maven2/org/openjfx/javafx-base/14/javafx-base-14.pom
   sha256: 30e566fd7171dc271b3f84f9e4246ee6edec97266db4d3445af89bd64eb55de2
   only-arches: [aarch64]
